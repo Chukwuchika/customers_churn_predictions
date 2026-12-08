@@ -3,7 +3,7 @@ import pandas as pd
 import joblib
 
 # load the saved machine learning model
-model = joblib.load("models/customer_churn_model.pkl")
+model = joblib.load("customer_churn_model.pkl")
 
 # set up the application
 st.set_page_config(
